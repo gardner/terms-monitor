@@ -1,0 +1,37 @@
+Analyze this terms and conditions/privacy policy document and evaluate it based on these criteria:
+
+{% for criterion in criteria %}
+{{ loop.index }}. **{{ criterion.name }}** (0-10): {{ criterion.description }}
+{% endfor %}
+
+Provide:
+- A score for each criterion (0-10, where 10 is best)
+- Detailed reasoning for each score (at least 2-3 sentences)
+- An overall score (average of all criteria)
+- A comprehensive summary of the document's stance
+- Key concerns that users should be aware of
+- Positive aspects that protect users
+
+IMPORTANT: 
+- Read and analyze the ENTIRE document, not just the beginning
+- Be specific in your reasoning, citing actual clauses when relevant
+- Consider the cumulative effect of all policies
+- Focus on practical implications for users
+
+Return your analysis as JSON with this exact structure:
+{
+    "scores": {
+        {% for criterion in criteria %}"{{ criterion.key }}": <float>{% if not loop.last %},
+        {% endif %}{% endfor %}
+    },
+    "reasoning": {
+        {% for criterion in criteria %}"{{ criterion.key }}": "<detailed reasoning>"{% if not loop.last %},
+        {% endif %}{% endfor %}
+    },
+    "summary": "<comprehensive summary>",
+    "key_concerns": ["<concern1>", "<concern2>", ...],
+    "positive_aspects": ["<positive1>", "<positive2>", ...]
+}
+
+Document to analyze ({{ document_length }} characters):
+{{ content }}
