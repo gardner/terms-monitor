@@ -10,7 +10,7 @@ This is a Terms and Conditions Monitor - an AI-powered tool that automatically f
 
 ### Package Management
 - Use `uv` instead of `pip` for Python package management
-- The project uses Poetry for dependency management (pyproject.toml)
+- The project uses standard pyproject.toml (PEP 517/518 format)
 
 ### Git Configuration
 ```bash
@@ -46,8 +46,8 @@ git config user.email "gardner@aifactory.nz"
 # Install dependencies with uv
 uv pip install -e .
 
-# Or with Poetry
-poetry install
+# Install with dev dependencies
+uv pip install -e ".[dev]"
 ```
 
 ### Running Tests

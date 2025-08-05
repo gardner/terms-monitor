@@ -17,21 +17,21 @@ An AI-powered tool that automatically fetches, analyzes, and evaluates terms of 
 ### Prerequisites
 
 - Python 3.10 or higher
-- Poetry or pip for dependency management
+- uv (recommended) or pip for dependency management
 - Google Gemini API key
 
-### Using Poetry (Recommended)
+### Using uv (Recommended)
 
 ```bash
 # Clone the repository
 git clone https://github.com/yourusername/terms-monitor.git
 cd terms-monitor
 
-# Install dependencies
-poetry install
+# Install dependencies with uv
+uv pip install -e .
 
-# Activate virtual environment
-poetry shell
+# Install with dev dependencies
+uv pip install -e ".[dev]"
 ```
 
 ### Using pip
@@ -47,13 +47,9 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # Install package
 pip install -e .
-```
 
-### Using uv (Fast Python Package Manager)
-
-```bash
-# Install dependencies
-uv pip install -e .
+# Install with dev dependencies
+pip install -e ".[dev]"
 ```
 
 ## Configuration

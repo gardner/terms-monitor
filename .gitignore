@@ -55,8 +55,8 @@ coverage.xml
 *.cover
 .hypothesis/
 
-# Poetry
-poetry.lock
+# uv
+uv.lock
 
 # mypy
 .mypy_cache/
@@ -69,3 +69,4 @@ dmypy.json
 # Local development
 *.log
 .python-version
+CLAUDE.local.md
