@@ -1,0 +1,47 @@
+{
+  "tools": [
+    {
+      "name": "OpenAI ChatGPT",
+      "terms_url": "https://openai.com/policies/terms-of-use",
+      "privacy_url": "https://openai.com/policies/privacy-policy"
+    },
+    {
+      "name": "Anthropic Claude",
+      "terms_url": "https://www.anthropic.com/legal/consumer-terms",
+      "privacy_url": "https://www.anthropic.com/legal/privacy"
+    },
+    {
+      "name": "Google Gemini",
+      "terms_url": "https://ai.google.dev/gemini-api/terms",
+      "privacy_url": "https://policies.google.com/privacy"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "terms_url": "https://www.microsoft.com/en-us/servicesagreement",
+      "privacy_url": "https://privacy.microsoft.com/en-us/privacystatement"
+    },
+    {
+      "name": "Perplexity AI",
+      "terms_url": "https://perplexity.ai/tos",
+      "privacy_url": "https://perplexity.ai/privacy"
+    }
+  ],
+  "evaluation_criteria": {
+    "weights": {
+      "data_privacy": 1.5,
+      "user_consent": 1.2,
+      "transparency": 1.0,
+      "data_retention": 1.0,
+      "copyright_compliance": 1.0
+    }
+  },
+  "analyzer": {
+    "model": "gemini-2.0-flash",
+    "temperature": 0.1,
+    "max_output_tokens": 8192
+  },
+  "fetcher": {
+    "cache_hours": 24,
+    "timeout_seconds": 30
+  }
+}
