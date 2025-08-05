@@ -77,7 +77,7 @@ ruff check --fix terms_monitor tests
 ### Running the Application
 ```bash
 # Set environment variable
-export GENAI_API_KEY=your-gemini-api-key
+export GOOGLE_API_KEY=your-gemini-api-key
 
 # Evaluate specific tool
 python -m terms_monitor --tool "OpenAI ChatGPT"

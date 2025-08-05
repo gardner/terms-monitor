@@ -65,7 +65,7 @@ cp .env.example .env
 Edit `.env` and add your Gemini API key:
 
 ```bash
-GENAI_API_KEY=your-gemini-api-key-here
+GOOGLE_API_KEY=your-gemini-api-key-here
 ```
 
 ### 2. Configure Tools to Monitor

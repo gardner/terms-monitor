@@ -290,10 +290,10 @@ def main(
     )
 
     # Get API key
-    api_key = os.getenv("GENAI_API_KEY")
+    api_key = os.getenv("GOOGLE_API_KEY")
     if not api_key:
-        console.print("[bold red]Error: GENAI_API_KEY environment variable not set[/bold red]")
-        console.print("Please set your Gemini API key: export GENAI_API_KEY=your-api-key")
+        console.print("[bold red]Error: GOOGLE_API_KEY environment variable not set[/bold red]")
+        console.print("Please set your Gemini API key: export GOOGLE_API_KEY=your-api-key")
         sys.exit(1)
 
     # Initialize monitor
@@ -323,7 +323,7 @@ def main(
 
         # Generate report
         report_content = monitor.generate_report(evaluations, format)
-        
+
         # Save report
         report_path = Path(f"report_{datetime.now().strftime('%Y%m%d_%H%M%S')}.{format if format != 'json' else 'json'}")
         report_path.write_text(report_content)
